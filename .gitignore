@@ -1,0 +1,8 @@
+# Ignorar entornos virtuales y archivos de entorno
+
+# Carpetas venv y .venv (en cualquier nivel)
+venv/
+.venv/
+
+# Archivos .env (en cualquier carpeta)
+.env
